@@ -1,31 +1,37 @@
 ---
-name: "Requisito Não Funcional (RNF)"
-about: Definir uma característica de qualidade do sistema
-title: "RNFXX — "
-labels: ["RNF"]
+name: "Requisito Funcional (RF)"
+about: Descrever uma funcionalidade que o sistema deve possuir
+title: "RFXX — "
+labels: ["RF"]
 ---
 
-# 🛡 Requisito Não Funcional — RNFXX  
-(Altere RNFXX para o número apropriado)
+# 📝 Requisito Funcional — RFXX  
+(Altere RFXX para o número apropriado)
 
-## 📝 Descrição
+## 🎯 Descrição
+Descreva claramente o que o sistema deve fazer.
+
 Exemplo:  
-_O sistema deve responder às requisições em até 2 segundos._
+_O sistema deve permitir que o usuário realize login com e-mail e senha._
 
 ---
 
-## 🧪 Critério de Verificação
-Descreva como esse requisito será testado/validado.
+## 🎯 Objetivo de Negócio
+Por que esse requisito existe?
 
 ---
 
-## 🔄 Área Impactada
-- [ ] Performance  
-- [ ] Segurança  
-- [ ] Usabilidade  
-- [ ] Compatibilidade  
-- [ ] Outro: _________
+## ✔ Critérios de Aceitação
+- [ ] Critério 1  
+- [ ] Critério 2  
+- [ ] Critério 3  
+
+---
+
+## 🔗 Casos de Uso Relacionados
+- UCXX — Nome do caso de uso
 
 ---
 
 ## 📌 Observações
+(Se necessário)
